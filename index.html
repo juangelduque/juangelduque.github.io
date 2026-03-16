@@ -17,6 +17,8 @@
       --accent-light: #f9ecea;
       --blue: #1a6b8a;
       --blue-light: #e8f4f8;
+      --green: #1e6b45;
+      --green-light: #e8f4ee;
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -44,353 +46,84 @@
       align-items: center;
       height: 56px;
     }
-
-    .nav-name {
-      font-weight: 500;
-      font-size: 0.95rem;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 2rem;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
+    .nav-name { font-weight: 500; font-size: 0.95rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
     .nav-links a:hover { color: var(--ink); }
-
     @media (max-width: 540px) { .nav-links { display: none; } }
 
     /* ── HERO ── */
-    .hero {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 6rem 2rem 4rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-eyebrow {
-      font-size: 0.75rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 1.5rem;
-    }
-
-    .hero h1 {
-      font-family: 'Lora', serif;
-      font-size: clamp(2.6rem, 6vw, 4rem);
-      font-weight: 600;
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.5rem;
-    }
-
+    .hero { max-width: 860px; margin: 0 auto; padding: 6rem 2rem 4rem; border-bottom: 1px solid var(--border); }
+    .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.5rem; }
+    .hero h1 { font-family: 'Lora', serif; font-size: clamp(2.6rem, 6vw, 4rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1.5rem; }
     .hero h1 span { color: var(--accent); }
-
-    .hero-bio {
-      font-size: 1.1rem;
-      color: #4a4035;
-      max-width: 580px;
-      line-height: 1.75;
-      margin-bottom: 2.5rem;
-    }
-
-    /* placeholder de bio */
-    .hero-bio.placeholder {
-      background: var(--cream);
-      border: 1px dashed var(--border);
-      border-radius: 4px;
-      padding: 1rem 1.2rem;
-      font-style: italic;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.6rem 1.4rem;
-      font-size: 0.85rem;
-      font-weight: 400;
-      border-radius: 3px;
-      text-decoration: none;
-      transition: all 0.2s;
-      cursor: pointer;
-      border: 1px solid;
-    }
-
-    .btn-primary {
-      background: var(--ink);
-      color: var(--paper);
-      border-color: var(--ink);
-    }
-
+    .hero-bio { font-size: 1.1rem; color: #4a4035; max-width: 580px; line-height: 1.75; margin-bottom: 2.5rem; }
+    .hero-bio.placeholder { background: var(--cream); border: 1px dashed var(--border); border-radius: 4px; padding: 1rem 1.2rem; font-style: italic; color: var(--muted); font-size: 0.9rem; }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.4rem; font-size: 0.85rem; font-weight: 400; border-radius: 3px; text-decoration: none; transition: all 0.2s; cursor: pointer; border: 1px solid; }
+    .btn-primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
     .btn-primary:hover { background: #3a342c; }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--ink);
-      border-color: var(--border);
-    }
-
+    .btn-secondary { background: transparent; color: var(--ink); border-color: var(--border); }
     .btn-secondary:hover { border-color: var(--ink); }
 
     /* ── SECCIONES ── */
-    .section {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 4.5rem 2rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .section-label {
-      font-size: 0.7rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
+    .section { max-width: 860px; margin: 0 auto; padding: 4.5rem 2rem; border-bottom: 1px solid var(--border); }
+    .section-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; }
+    .section-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
     .section-rule { flex: 1; height: 1px; background: var(--border); }
-
-    .section-title {
-      font-family: 'Lora', serif;
-      font-size: 1.7rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin-bottom: 1.2rem;
-    }
+    .section-title { font-family: 'Lora', serif; font-size: 1.7rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
 
     /* ── HABILIDADES ── */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-      gap: 0.7rem;
-    }
-
-    .skill-tag {
-      background: var(--cream);
-      border: 1px solid var(--border);
-      border-radius: 3px;
-      padding: 0.6rem 1rem;
-      font-size: 0.85rem;
-      font-weight: 400;
-      color: var(--ink);
-      text-align: center;
-    }
-
-    .skill-tag.highlight {
-      background: var(--accent-light);
-      border-color: rgba(192,57,43,0.25);
-      color: var(--accent);
-      font-weight: 500;
-    }
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.7rem; }
+    .skill-tag { background: var(--cream); border: 1px solid var(--border); border-radius: 3px; padding: 0.6rem 1rem; font-size: 0.85rem; font-weight: 400; color: var(--ink); text-align: center; }
+    .skill-tag.highlight { background: var(--accent-light); border-color: rgba(192,57,43,0.25); color: var(--accent); font-weight: 500; }
 
     /* ── PROYECTO ── */
-    .project-card {
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      overflow: hidden;
-      margin-bottom: 1.5rem;
-    }
-
-    .project-card-top {
-      padding: 2rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .project-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.3rem 0.8rem;
-      border-radius: 2px;
-      margin-bottom: 1.2rem;
-      background: var(--accent-light);
-      color: var(--accent);
-      border: 1px solid rgba(192,57,43,0.2);
-      font-weight: 500;
-    }
-
-    .project-title {
-      font-family: 'Lora', serif;
-      font-size: 1.4rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      margin-bottom: 0.8rem;
-    }
-
-    .project-desc {
-      font-size: 0.95rem;
-      color: #4a4035;
-      line-height: 1.7;
-      max-width: 640px;
-      margin-bottom: 1.5rem;
-    }
-
-    .project-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .project-tag {
-      font-size: 0.75rem;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 0.2rem 0.65rem;
-      border-radius: 2px;
-    }
-
-    .project-card-bottom {
-      background: var(--cream);
-      padding: 1.2rem 2rem;
-      display: flex;
-      gap: 1.2rem;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .project-link {
-      font-size: 0.82rem;
-      color: var(--blue);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-weight: 400;
-      transition: gap 0.2s;
-    }
-
+    .project-card { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; margin-bottom: 1.5rem; }
+    .project-card-top { padding: 2rem; border-bottom: 1px solid var(--border); }
+    .project-badge { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.8rem; border-radius: 2px; margin-bottom: 1.2rem; font-weight: 500; }
+    .badge-bi { background: var(--accent-light); color: var(--accent); border: 1px solid rgba(192,57,43,0.2); }
+    .badge-ml { background: var(--green-light); color: var(--green); border: 1px solid rgba(30,107,69,0.2); }
+    .project-title { font-family: 'Lora', serif; font-size: 1.4rem; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 0.8rem; }
+    .project-desc { font-size: 0.95rem; color: #4a4035; line-height: 1.7; max-width: 680px; margin-bottom: 1.5rem; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .project-tag { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--border); padding: 0.2rem 0.65rem; border-radius: 2px; }
+    .project-card-bottom { background: var(--cream); padding: 1.2rem 2rem; display: flex; gap: 1.2rem; flex-wrap: wrap; align-items: center; }
+    .project-link { font-size: 0.82rem; color: var(--blue); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 400; transition: gap 0.2s; }
     .project-link:hover { gap: 0.7rem; }
 
-    /* ── PLACEHOLDER GENÉRICO ── */
-    .placeholder-block {
-      background: var(--cream);
-      border: 1.5px dashed var(--border);
-      border-radius: 6px;
-      padding: 2.5rem;
-      text-align: center;
-    }
+    /* ── BULLETS TÉCNICOS ── */
+    .bullets { margin: 1rem 0 1.5rem; padding-left: 1.2rem; }
+    .bullets li { font-size: 0.88rem; color: var(--muted); line-height: 1.65; margin-bottom: 0.45rem; }
+    .bullets li strong { color: var(--ink); font-weight: 500; }
 
-    .placeholder-block p {
-      font-size: 0.88rem;
-      color: var(--muted);
-      font-style: italic;
-      margin: 0;
-    }
-
-    .placeholder-block strong {
-      display: block;
-      font-style: normal;
-      font-weight: 500;
-      font-size: 0.9rem;
-      color: #9a8f83;
-      margin-bottom: 0.4rem;
-    }
+    /* ── PLACEHOLDER ── */
+    .placeholder-block { background: var(--cream); border: 1.5px dashed var(--border); border-radius: 6px; padding: 2.5rem; text-align: center; }
+    .placeholder-block p { font-size: 0.88rem; color: var(--muted); font-style: italic; margin: 0; }
+    .placeholder-block strong { display: block; font-style: normal; font-weight: 500; font-size: 0.9rem; color: #9a8f83; margin-bottom: 0.4rem; }
 
     /* ── CONTACTO ── */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-      gap: 1rem;
-    }
-
-    .contact-item {
-      background: var(--cream);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1.2rem 1.4rem;
-      text-decoration: none;
-      color: var(--ink);
-      transition: border-color 0.2s;
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-    }
-
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+    .contact-item { background: var(--cream); border: 1px solid var(--border); border-radius: 4px; padding: 1.2rem 1.4rem; text-decoration: none; color: var(--ink); transition: border-color 0.2s; display: flex; flex-direction: column; gap: 0.3rem; }
     .contact-item:hover { border-color: var(--ink); }
-
-    .contact-label {
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    .contact-value {
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--ink);
-    }
-
-    .contact-item.placeholder-item .contact-value {
-      color: var(--muted);
-      font-style: italic;
-      font-weight: 300;
-      font-size: 0.82rem;
-    }
+    .contact-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+    .contact-value { font-size: 0.9rem; font-weight: 500; color: var(--ink); }
+    .contact-item.placeholder-item .contact-value { color: var(--muted); font-style: italic; font-weight: 300; font-size: 0.82rem; }
 
     /* ── FOOTER ── */
-    footer {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .footer-copy {
-      font-size: 0.78rem;
-      color: var(--muted);
-      letter-spacing: 0.05em;
-    }
-
-    .footer-made {
-      font-size: 0.75rem;
-      color: var(--border);
-      letter-spacing: 0.05em;
-    }
+    footer { max-width: 860px; margin: 0 auto; padding: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .footer-copy { font-size: 0.78rem; color: var(--muted); }
+    .footer-made { font-size: 0.75rem; color: var(--border); }
 
     /* ── ANIMACIONES ── */
-    .fade-in {
-      opacity: 0;
-      transform: translateY(14px);
-      transition: opacity 0.5s ease, transform 0.5s ease;
-    }
+    .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
     .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 540px) {
+      .hero { padding: 3rem 1.5rem 2rem; }
+      .section { padding: 3rem 1.5rem; }
+      footer { padding: 2rem 1.5rem; flex-direction: column; align-items: flex-start; }
+    }
   </style>
 </head>
 <body>
@@ -443,9 +176,13 @@
       <span class="skill-tag highlight">Power BI</span>
       <span class="skill-tag highlight">DAX</span>
       <span class="skill-tag highlight">Power Query</span>
-      <span class="skill-tag highlight">Análisis geoespacial</span>
+      <span class="skill-tag highlight">Python</span>
+      <span class="skill-tag highlight">OpenCV</span>
+      <span class="skill-tag highlight">Machine Learning</span>
+      <span class="skill-tag">Análisis geoespacial</span>
+      <span class="skill-tag">OCR / Tesseract</span>
       <span class="skill-tag">Modelado de datos</span>
-      <span class="skill-tag">Datos abiertos (DANE)</span>
+      <span class="skill-tag">Datos abiertos</span>
       <span class="skill-tag" style="border-style:dashed; color:var(--muted);">+ Agrega más</span>
     </div>
   </section>
@@ -458,39 +195,84 @@
     </div>
     <h2 class="section-title fade-in">Trabajo destacado</h2>
 
-    <!-- PROYECTO: MOVILIDAD BOGOTÁ -->
+    <!-- PROYECTO 1: MOVILIDAD -->
     <div class="project-card fade-in">
       <div class="project-card-top">
-        <span class="project-badge">Power BI · Geoespacial</span>
+        <span class="project-badge badge-bi">Power BI · Datos abiertos</span>
         <h3 class="project-title">Densidad poblacional del transporte público de Bogotá</h3>
         <p class="project-desc">
-          Dos dashboards interactivos que visualizan la distribución geoespacial de los usuarios
-          del sistema Transmilenio y el SITP. El análisis cruza datos demográficos del DANE
-          con cartografía del IDECA para identificar zonas de alta demanda, brechas de cobertura
-          y patrones de movilidad por localidad y UPZ.
+          Dos dashboards interactivos que visualizan la distribución geoespacial de la demanda
+          del sistema Transmilenio y el SITP, construidos sobre los datos abiertos de validaciones
+          por estación y parada. El análisis permite identificar los puntos de mayor afluencia,
+          brechas de cobertura entre sistemas y patrones de movilidad por corredor y localidad.
         </p>
+        <ul class="bullets">
+          <li>Fuente de datos: <strong>validaciones oficiales por estación/parada de Transmilenio</strong> — datos abiertos de la SDM</li>
+          <li>Cruce geoespacial de flujos de validación con la malla vial y distribución de localidades de Bogotá</li>
+          <li>Modelado en <strong>Power BI</strong> con DAX para calcular índices de densidad relativa y comparativos entre sistemas</li>
+          <li>Visualización con mapas de calor, filtros dinámicos por corredor, estación y rango de fechas</li>
+        </ul>
         <div class="project-tags">
           <span class="project-tag">Transmilenio BRT</span>
           <span class="project-tag">SITP Urbano</span>
+          <span class="project-tag">Power BI</span>
           <span class="project-tag">DAX</span>
           <span class="project-tag">Power Query</span>
-          <span class="project-tag">Modelo estrella</span>
-          <span class="project-tag">Datos DANE / IDECA</span>
+          <span class="project-tag">Datos abiertos SDM</span>
           <span class="project-tag">Bogotá, Colombia</span>
         </div>
       </div>
       <div class="project-card-bottom">
         <a class="project-link" href="#" onclick="return false;">
-          🎬 Ver recorrido en video <span>→</span>
+          🎬 Ver recorrido en video →
         </a>
         <span style="font-size:0.78rem; color:var(--muted); font-style:italic;">← Reemplaza con tu link de YouTube</span>
       </div>
     </div>
 
-    <!-- PROYECTO PLACEHOLDER -->
+    <!-- PROYECTO 2: ESCRUTINIO ELECTORAL -->
+    <div class="project-card fade-in">
+      <div class="project-card-top">
+        <span class="project-badge badge-ml">Python · Computer Vision · ML</span>
+        <h3 class="project-title">Sistema de conteo automatizado de votos — Formularios E-14</h3>
+        <p class="project-desc">
+          Pipeline de visión por computadora y machine learning que procesa automáticamente
+          actas de escrutinio electoral colombianas (formularios E-14 en PDF). El sistema detecta
+          y extrae celdas de dígitos manuscritos usando OpenCV, los clasifica con un modelo SVM
+          entrenado y valida los resultados contra los totales impresos — sin depender de
+          coordenadas fijas, adaptable a cualquier formato de PDF.
+        </p>
+        <ul class="bullets">
+          <li>Conversión de PDFs a imágenes con <strong>pdf2image</strong> a 200 DPI para extracción de alta fidelidad</li>
+          <li>Detección morfológica del grid de candidatos con <strong>OpenCV</strong> — sin coordenadas fijas, adaptable a cualquier dimensión de documento</li>
+          <li><strong>OCR con Tesseract</strong> para localización automática de la sección del partido objetivo</li>
+          <li>Entrenamiento de modelo <strong>SVM</strong> para clasificación de dígitos manuscritos (0–9) y marcas ✗</li>
+          <li>Servidor de etiquetado manual en <strong>WebSocket</strong> para alimentar el pipeline de entrenamiento</li>
+          <li>Validación cruzada automática: compara votos calculados vs. total impreso y segrega actas con discrepancias</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">Python</span>
+          <span class="project-tag">OpenCV</span>
+          <span class="project-tag">Computer Vision</span>
+          <span class="project-tag">OCR / Tesseract</span>
+          <span class="project-tag">SVM</span>
+          <span class="project-tag">pdf2image</span>
+          <span class="project-tag">WebSocket</span>
+          <span class="project-tag">Automatización de documentos</span>
+        </div>
+      </div>
+      <div class="project-card-bottom">
+        <a class="project-link" href="#" onclick="return false;">
+          💻 Ver código en GitHub →
+        </a>
+        <span style="font-size:0.78rem; color:var(--muted); font-style:italic;">← Reemplaza con el link al repositorio</span>
+      </div>
+    </div>
+
+    <!-- PLACEHOLDER -->
     <div class="placeholder-block fade-in">
       <strong>✏️ Próximo proyecto</strong>
-      <p>Cuando tengas un segundo proyecto listo, va aquí. Puedes pedirme ayuda para presentarlo.</p>
+      <p>Cuando tengas un tercer proyecto listo, va aquí. Puedes pedirme ayuda para presentarlo.</p>
     </div>
   </section>
 
@@ -536,14 +318,14 @@
         <span class="contact-label">LinkedIn</span>
         <span class="contact-value">✏️ linkedin.com/in/tu-perfil</span>
       </a>
-      <a class="contact-item placeholder-item" href="#">
+      <a class="contact-item" href="https://github.com/juangelduque" target="_blank">
         <span class="contact-label">GitHub</span>
-        <span class="contact-value">✏️ github.com/tu-usuario</span>
+        <span class="contact-value">github.com/juangelduque</span>
       </a>
-      <a class="contact-item placeholder-item" href="#">
+      <div class="contact-item">
         <span class="contact-label">Ubicación</span>
         <span class="contact-value">Bogotá, Colombia</span>
-      </a>
+      </div>
     </div>
   </section>
 
