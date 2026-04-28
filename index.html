@@ -3,332 +3,171 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Juan Angel Duque Lara — Portafolio</title>
-  <meta name="description" content="Portafolio profesional de Juan Angel Duque Lara — Analista de datos, Bogotá, Colombia." />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <title>Juan Angel Duque Lara | Data Analyst Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --paper: #faf7f2;
-      --cream: #f2ede4;
-      --ink: #1a1612;
-      --muted: #7a6f63;
-      --border: #ddd7cc;
-      --accent: #c0392b;
-      --accent-light: #f9ecea;
-      --blue: #1a6b8a;
-      --blue-light: #e8f4f8;
-      --green: #1e6b45;
-      --green-light: #e8f4ee;
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --secondary: #555555;
+      --accent: #0047AB; /* Azul corporativo analítico */
+      --accent-light: #f0f4f8;
+      --border: #e1e4e8;
+      --tag-bg: #f6f8fa;
     }
 
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: 'DM Sans', sans-serif;
-      font-weight: 300;
-      font-size: 16px;
-      line-height: 1.7;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { 
+      font-family: 'Inter', sans-serif; 
+      background-color: var(--bg); 
+      color: var(--text); 
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* ── NAV ── */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--paper);
-      border-bottom: 1px solid var(--border);
-      padding: 0 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      height: 56px;
+    .container { max-width: 900px; margin: 0 auto; padding: 0 40px; }
+
+    /* --- HEADER --- */
+    header { padding: 100px 0 60px; border-bottom: 1px solid var(--border); }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-bottom: 10px; display: block; }
+    h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px; }
+    .intro { font-size: 1.25rem; color: var(--secondary); max-width: 650px; font-weight: 300; }
+
+    /* --- SECTION TITLES --- */
+    .section-title { padding: 60px 0 30px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--secondary); border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+
+    /* --- PROJECT CARDS --- */
+    .project { margin-bottom: 80px; display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .project-header { display: flex; justify-content: space-between; align-items: flex-start; }
+    .project-title { font-size: 1.8rem; font-weight: 600; margin-bottom: 10px; }
+    .project-stack { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .tag { background: var(--tag-bg); border: 1px solid var(--border); padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; color: var(--secondary); font-weight: 500; }
+    .tag.highlight { background: var(--accent-light); color: var(--accent); border-color: var(--accent); }
+
+    .project-body { color: var(--secondary); margin-bottom: 25px; }
+    .project-body p { margin-bottom: 15px; color: var(--text); font-weight: 400; }
+    .project-body ul { list-style: none; }
+    .project-body li { position: relative; padding-left: 20px; margin-bottom: 8px; font-size: 0.95rem; }
+    .project-body li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
+
+    .btn-github { 
+      display: inline-flex; 
+      align-items: center; 
+      gap: 10px; 
+      padding: 12px 24px; 
+      background: var(--text); 
+      color: white; 
+      text-decoration: none; 
+      border-radius: 6px; 
+      font-size: 0.9rem; 
+      font-weight: 500;
+      transition: opacity 0.2s;
     }
-    .nav-name { font-weight: 500; font-size: 0.95rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
-    .nav-links { display: flex; gap: 2rem; list-style: none; }
-    .nav-links a { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
-    .nav-links a:hover { color: var(--ink); }
-    @media (max-width: 540px) { .nav-links { display: none; } }
+    .btn-github:hover { opacity: 0.9; }
 
-    /* ── HERO ── */
-    .hero { max-width: 860px; margin: 0 auto; padding: 6rem 2rem 4rem; border-bottom: 1px solid var(--border); }
-    .hero-eyebrow { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.5rem; }
-    .hero h1 { font-family: 'Lora', serif; font-size: clamp(2.6rem, 6vw, 4rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; margin-bottom: 1.5rem; }
-    .hero h1 span { color: var(--accent); }
-    .hero-bio { font-size: 1.1rem; color: #4a4035; max-width: 580px; line-height: 1.75; margin-bottom: 2.5rem; }
-    .hero-bio.placeholder { background: var(--cream); border: 1px dashed var(--border); border-radius: 4px; padding: 1rem 1.2rem; font-style: italic; color: var(--muted); font-size: 0.9rem; }
-    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.4rem; font-size: 0.85rem; font-weight: 400; border-radius: 3px; text-decoration: none; transition: all 0.2s; cursor: pointer; border: 1px solid; }
-    .btn-primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-    .btn-primary:hover { background: #3a342c; }
-    .btn-secondary { background: transparent; color: var(--ink); border-color: var(--border); }
-    .btn-secondary:hover { border-color: var(--ink); }
+    /* --- CONTACT --- */
+    footer { padding: 60px 0 100px; border-top: 1px solid var(--border); }
+    .contact-links { display: flex; gap: 30px; margin-top: 20px; }
+    .contact-links a { color: var(--text); text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--border); padding-bottom: 2px; }
+    .contact-links a:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* ── SECCIONES ── */
-    .section { max-width: 860px; margin: 0 auto; padding: 4.5rem 2rem; border-bottom: 1px solid var(--border); }
-    .section-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2.5rem; }
-    .section-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
-    .section-rule { flex: 1; height: 1px; background: var(--border); }
-    .section-title { font-family: 'Lora', serif; font-size: 1.7rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 1.2rem; }
-
-    /* ── HABILIDADES ── */
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.7rem; }
-    .skill-tag { background: var(--cream); border: 1px solid var(--border); border-radius: 3px; padding: 0.6rem 1rem; font-size: 0.85rem; font-weight: 400; color: var(--ink); text-align: center; }
-    .skill-tag.highlight { background: var(--accent-light); border-color: rgba(192,57,43,0.25); color: var(--accent); font-weight: 500; }
-
-    /* ── PROYECTO ── */
-    .project-card { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; margin-bottom: 1.5rem; }
-    .project-card-top { padding: 2rem; border-bottom: 1px solid var(--border); }
-    .project-badge { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.8rem; border-radius: 2px; margin-bottom: 1.2rem; font-weight: 500; }
-    .badge-bi { background: var(--accent-light); color: var(--accent); border: 1px solid rgba(192,57,43,0.2); }
-    .badge-ml { background: var(--green-light); color: var(--green); border: 1px solid rgba(30,107,69,0.2); }
-    .project-title { font-family: 'Lora', serif; font-size: 1.4rem; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 0.8rem; }
-    .project-desc { font-size: 0.95rem; color: #4a4035; line-height: 1.7; max-width: 680px; margin-bottom: 1.5rem; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .project-tag { font-size: 0.75rem; color: var(--muted); border: 1px solid var(--border); padding: 0.2rem 0.65rem; border-radius: 2px; }
-    .project-card-bottom { background: var(--cream); padding: 1.2rem 2rem; display: flex; gap: 1.2rem; flex-wrap: wrap; align-items: center; }
-    .project-link { font-size: 0.82rem; color: var(--blue); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 400; transition: gap 0.2s; }
-    .project-link:hover { gap: 0.7rem; }
-
-    /* ── BULLETS TÉCNICOS ── */
-    .bullets { margin: 1rem 0 1.5rem; padding-left: 1.2rem; }
-    .bullets li { font-size: 0.88rem; color: var(--muted); line-height: 1.65; margin-bottom: 0.45rem; }
-    .bullets li strong { color: var(--ink); font-weight: 500; }
-
-    /* ── PLACEHOLDER ── */
-    .placeholder-block { background: var(--cream); border: 1.5px dashed var(--border); border-radius: 6px; padding: 2.5rem; text-align: center; }
-    .placeholder-block p { font-size: 0.88rem; color: var(--muted); font-style: italic; margin: 0; }
-    .placeholder-block strong { display: block; font-style: normal; font-weight: 500; font-size: 0.9rem; color: #9a8f83; margin-bottom: 0.4rem; }
-
-    /* ── CONTACTO ── */
-    .contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
-    .contact-item { background: var(--cream); border: 1px solid var(--border); border-radius: 4px; padding: 1.2rem 1.4rem; text-decoration: none; color: var(--ink); transition: border-color 0.2s; display: flex; flex-direction: column; gap: 0.3rem; }
-    .contact-item:hover { border-color: var(--ink); }
-    .contact-label { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
-    .contact-value { font-size: 0.9rem; font-weight: 500; color: var(--ink); }
-    .contact-item.placeholder-item .contact-value { color: var(--muted); font-style: italic; font-weight: 300; font-size: 0.82rem; }
-
-    /* ── FOOTER ── */
-    footer { max-width: 860px; margin: 0 auto; padding: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-    .footer-copy { font-size: 0.78rem; color: var(--muted); }
-    .footer-made { font-size: 0.75rem; color: var(--border); }
-
-    /* ── ANIMACIONES ── */
-    .fade-in { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 540px) {
-      .hero { padding: 3rem 1.5rem 2rem; }
-      .section { padding: 3rem 1.5rem; }
-      footer { padding: 2rem 1.5rem; flex-direction: column; align-items: flex-start; }
+    @media (max-width: 600px) {
+      h1 { font-size: 2.5rem; }
+      .container { padding: 0 20px; }
     }
   </style>
 </head>
 <body>
 
-  <nav>
-    <a href="#" class="nav-name">Juan Angel Duque Lara</a>
-    <ul class="nav-links">
-      <li><a href="#sobre-mi">Sobre mí</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#experiencia">Experiencia</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-    </ul>
-  </nav>
+  <div class="container">
+    <header>
+      <span class="eyebrow">Analista de Datos</span>
+      <h1>Juan Angel<br>Duque Lara</h1>
+      <p class="intro">Especializado en transformar datos complejos en decisiones estratégicas mediante modelos predictivos, análisis estadístico y visualización avanzada.</p>
+    </header>
 
-  <header class="hero">
-    <p class="hero-eyebrow">Bogotá, Colombia · Analista de datos</p>
-    <h1>Juan Angel<br><span>Duque Lara</span></h1>
-    <p class="hero-bio placeholder">
-      ✏️ Aquí va tu presentación personal — 2 o 3 frases sobre quién eres, en qué te especializas y qué te mueve profesionalmente. Cuéntame y lo escribimos juntos.
-    </p>
-    <div class="hero-actions">
-      <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-      <a href="#contacto" class="btn btn-secondary">Contacto</a>
-    </div>
-  </header>
+    <h2 class="section-title">Proyectos Seleccionados</h2>
 
-  <section class="section" id="sobre-mi">
-    <div class="section-header fade-in">
-      <span class="section-label">Sobre mí</span>
-      <div class="section-rule"></div>
-    </div>
-    <div class="placeholder-block fade-in">
-      <strong>✏️ Sección por completar</strong>
-      <p>Cuéntame un poco más sobre ti — tu historia, de dónde vienes, qué te llevó a los datos. Lo convertimos en un párrafo que conecte con quien lo lea.</p>
-    </div>
-  </section>
-
-  <section class="section" id="habilidades">
-    <div class="section-header fade-in">
-      <span class="section-label">Habilidades</span>
-      <div class="section-rule"></div>
-    </div>
-    <h2 class="section-title fade-in">Herramientas y tecnologías</h2>
-    <div class="skills-grid fade-in">
-      <span class="skill-tag highlight">Python</span>
-      <span class="skill-tag highlight">SQL</span>
-      <span class="skill-tag highlight">Pandas</span>
-      <span class="skill-tag highlight">Scikit-learn</span>
-      <span class="skill-tag highlight">Power BI</span>
-      <span class="skill-tag highlight">Machine Learning</span>
-      <span class="skill-tag">Modelado de datos</span>
-      <span class="skill-tag">Análisis estadístico</span>
-      <span class="skill-tag">Scoring</span>
-      <span class="skill-tag">Matplotlib</span>
-      <span class="skill-tag" style="border-style:dashed; color:var(--muted);">+ Agrega más</span>
-    </div>
-  </section>
-
-  <section class="section" id="proyectos">
-    <div class="section-header fade-in">
-      <span class="section-label">Proyectos</span>
-      <div class="section-rule"></div>
-    </div>
-    <h2 class="section-title fade-in">Trabajo destacado</h2>
-
-    <div class="project-card fade-in">
-      <div class="project-card-top">
-        <span class="project-badge badge-ml">Python · SQL · ML Predictivo</span>
+    <article class="project">
+      <div class="project-header">
         <h3 class="project-title">Customer Churn Analysis · Sector Telco</h3>
-        <p class="project-desc">
-          Evaluación y modelado de retención de clientes en la industria de telecomunicaciones. El proyecto combina análisis descriptivo y regresión logística para identificar perfiles en riesgo y proponer acciones comerciales basadas en datos.
-        </p>
-        <ul class="bullets">
+      </div>
+      <div class="project-stack">
+        <span class="tag highlight">Python (Pandas, Scikit-learn)</span>
+        <span class="tag">SQL</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Jupyter</span>
+      </div>
+      <div class="project-body">
+        <p>Análisis de retención y predicción de abandono para optimizar la rentabilidad del cliente.</p>
+        <ul>
           <li>Análisis de retención sobre <strong>7,043 clientes</strong> con 21 variables de comportamiento, contrato y servicios.</li>
-          <li>Segmentación de clientes en riesgo, identificación de drivers de churn y modelo predictivo (<strong>regresión logística</strong>) con interpretación de coeficientes.</li>
-          <li>Recomendaciones de retención cuantificadas con impacto estimado sobre ingresos recurrentes.</li>
+          <li>Segmentación de clientes en riesgo e identificación de drivers de churn mediante un <strong>modelo de regresión logística</strong> con interpretación de coeficientes.</li>
+          <li>Recomendaciones de retención con impacto estimado sobre ingresos recurrentes.</li>
         </ul>
-        <div class="project-tags">
-          <span class="project-tag">Python (pandas, scikit-learn)</span>
-          <span class="project-tag">SQL</span>
-          <span class="project-tag">Matplotlib</span>
-          <span class="project-tag">Jupyter</span>
-        </div>
       </div>
-      <div class="project-card-bottom">
-        <a class="project-link" href="https://github.com/juangelduque/customer-churn-telco" target="_blank">
-          💻 Ver código en GitHub →
-        </a>
-      </div>
-    </div>
+      <a href="https://github.com/juangelduque/customer-churn-telco" class="btn-github" target="_blank">
+        Explorar Repositorio GitHub
+      </a>
+    </article>
 
-    <div class="project-card fade-in">
-      <div class="project-card-top">
-        <span class="project-badge badge-bi">SQL · Python · Analytics</span>
+    <article class="project">
+      <div class="project-header">
         <h3 class="project-title">E-commerce Sales & Customer Analytics</h3>
-        <p class="project-desc">
-          Análisis integral de operaciones y comportamiento de clientes para el marketplace Olist (Brasil). A través de la integración de bases de datos relacionales complejas, se extrajeron insights clave sobre la eficiencia logística y la rentabilidad por cliente.
-        </p>
-        <ul class="bullets">
-          <li>Análisis sobre <strong>~100,000 órdenes reales</strong> integrando 9 tablas relacionadas con datos de pedidos, pagos, logística, geografía y reseñas.</li>
-          <li>Diseño de <strong>KPIs comerciales</strong>, segmentación RFM de clientes y análisis de la relación entre tiempos de entrega y satisfacción.</li>
-          <li>Dashboard ejecutivo con hallazgos accionables para áreas comerciales y de operaciones.</li>
+      </div>
+      <div class="project-stack">
+        <span class="tag highlight">SQL Advanced</span>
+        <span class="tag highlight">Python (Pandas)</span>
+        <span class="tag">Data Modeling</span>
+        <span class="tag">RFM Analysis</span>
+      </div>
+      <div class="project-body">
+        <p>Análisis profundo del marketplace Olist (Brasil) para la optimización de operaciones comerciales.</p>
+        <ul>
+          <li>Procesamiento de <strong>~100,000 órdenes reales</strong>, integrando 9 tablas relacionales de logística, pagos y geografía.</li>
+          <li>Diseño de <strong>KPIs comerciales y segmentación RFM</strong> para identificar los clientes de mayor valor.</li>
+          <li>Análisis de correlación entre tiempos de entrega y satisfacción del usuario con hallazgos accionables para operaciones.</li>
         </ul>
-        <div class="project-tags">
-          <span class="project-tag">SQL</span>
-          <span class="project-tag">Python (pandas)</span>
-          <span class="project-tag">Visualización de datos</span>
-          <span class="project-tag">Modelo de datos multi-tabla</span>
-        </div>
       </div>
-      <div class="project-card-bottom">
-        <a class="project-link" href="https://github.com/juangelduque/ecommerce-sales-analytics" target="_blank">
-          💻 Ver código en GitHub →
-        </a>
-      </div>
-    </div>
+      <a href="https://github.com/juangelduque/ecommerce-sales-analytics" class="btn-github" target="_blank">
+        Explorar Repositorio GitHub
+      </a>
+    </article>
 
-    <div class="project-card fade-in">
-      <div class="project-card-top">
-        <span class="project-badge badge-ml">Python · Análisis Estadístico · Scoring</span>
-        <h3 class="project-title">Credit Risk Analysis · Default de Tarjetas de Crédito</h3>
-        <p class="project-desc">
-          Construcción de un modelo de evaluación de riesgo crediticio para predecir la probabilidad de incumplimiento de pagos, permitiendo optimizar el balance entre la expansión de líneas de crédito y la exposición financiera.
-        </p>
-        <ul class="bullets">
-          <li>Análisis de morosidad sobre <strong>30,000 clientes</strong> de tarjeta de crédito, con variables demográficas, historial de pagos y montos.</li>
-          <li>Construcción de un modelo de scoring de riesgo, segmentación de perfiles y evaluación de métricas (<strong>AUC, precisión, recall</strong>).</li>
-          <li>Recomendaciones de política de crédito con cuantificación del trade-off entre cobertura y exposición al riesgo.</li>
+    <article class="project">
+      <div class="project-header">
+        <h3 class="project-title">Credit Risk Analysis · Default de Tarjetas</h3>
+      </div>
+      <div class="project-stack">
+        <span class="tag highlight">Scikit-learn</span>
+        <span class="tag">Statistical Analysis</span>
+        <span class="tag">Scoring Models</span>
+        <span class="tag">Credit Policy</span>
+      </div>
+      <div class="project-body">
+        <p>Desarrollo de un sistema de scoring de riesgo para la prevención de impagos financieros.</p>
+        <ul>
+          <li>Análisis de morosidad sobre <strong>30,000 clientes</strong> bancarios usando variables demográficas e historial de pagos.</li>
+          <li>Construcción de modelo de scoring evaluado con métricas de rigor financiero (<strong>AUC, Precisión, Recall</strong>).</li>
+          <li>Cuantificación del <strong>trade-off entre cobertura y riesgo</strong> para la toma de decisiones en políticas de crédito.</li>
         </ul>
-        <div class="project-tags">
-          <span class="project-tag">Python (pandas, scikit-learn)</span>
-          <span class="project-tag">Análisis estadístico</span>
-          <span class="project-tag">Scoring model</span>
-        </div>
       </div>
-      <div class="project-card-bottom">
-        <a class="project-link" href="https://github.com/juangelduque/credit-risk-analysis" target="_blank">
-          💻 Ver código en GitHub →
-        </a>
+      <a href="https://github.com/juangelduque/credit-risk-analysis" class="btn-github" target="_blank">
+        Explorar Repositorio GitHub
+      </a>
+    </article>
+
+    <footer>
+      <h2 class="section-title">Contacto</h2>
+      <p>¿Interesado en colaborar o conocer más sobre mi trabajo técnico?</p>
+      <div class="contact-links">
+        <a href="https://github.com/juangelduque" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/tu-perfil" target="_blank">LinkedIn</a>
+        <a href="mailto:tu@correo.com">Email</a>
       </div>
-    </div>
-  </section>
+      <p style="margin-top: 40px; font-size: 0.7rem; color: var(--secondary);">© 2024 Juan Angel Duque Lara | Bogotá, Colombia</p>
+    </footer>
+  </div>
 
-  <section class="section" id="experiencia">
-    <div class="section-header fade-in">
-      <span class="section-label">Experiencia</span>
-      <div class="section-rule"></div>
-    </div>
-    <h2 class="section-title fade-in">Trayectoria profesional</h2>
-    <div class="placeholder-block fade-in">
-      <strong>✏️ Sección por completar</strong>
-      <p>Cuéntame dónde has trabajado — empresa, cargo y años. Lo organizo en un formato limpio y profesional.</p>
-    </div>
-  </section>
-
-  <section class="section" id="educacion">
-    <div class="section-header fade-in">
-      <span class="section-label">Educación</span>
-      <div class="section-rule"></div>
-    </div>
-    <h2 class="section-title fade-in">Formación académica</h2>
-    <div class="placeholder-block fade-in">
-      <strong>✏️ Sección por completar</strong>
-      <p>Carrera, universidad, año de grado. También certificaciones si tienes — Power BI, Google, Coursera, etc.</p>
-    </div>
-  </section>
-
-  <section class="section" id="contacto">
-    <div class="section-header fade-in">
-      <span class="section-label">Contacto</span>
-      <div class="section-rule"></div>
-    </div>
-    <h2 class="section-title fade-in">Hablemos</h2>
-    <div class="contact-grid fade-in">
-      <a class="contact-item placeholder-item" href="#">
-        <span class="contact-label">Correo electrónico</span>
-        <span class="contact-value">✏️ tu@correo.com</span>
-      </a>
-      <a class="contact-item placeholder-item" href="#">
-        <span class="contact-label">LinkedIn</span>
-        <span class="contact-value">✏️ linkedin.com/in/tu-perfil</span>
-      </a>
-      <a class="contact-item" href="https://github.com/juangelduque" target="_blank">
-        <span class="contact-label">GitHub</span>
-        <span class="contact-value">github.com/juangelduque</span>
-      </a>
-      <div class="contact-item">
-        <span class="contact-label">Ubicación</span>
-        <span class="contact-value">Bogotá, Colombia</span>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <span class="footer-copy">© 2026 Juan Angel Duque Lara</span>
-    <span class="footer-made">Bogotá, Colombia</span>
-  </footer>
-
-  <script>
-    const obs = new IntersectionObserver(
-      es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }),
-      { threshold: 0.07 }
-    );
-    document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
-  </script>
 </body>
 </html>
