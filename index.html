@@ -128,7 +128,6 @@
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
     <a href="#" class="nav-name">Juan Angel Duque Lara</a>
     <ul class="nav-links">
@@ -140,7 +139,6 @@
     </ul>
   </nav>
 
-  <!-- HERO -->
   <header class="hero">
     <p class="hero-eyebrow">Bogotá, Colombia · Analista de datos</p>
     <h1>Juan Angel<br><span>Duque Lara</span></h1>
@@ -153,7 +151,6 @@
     </div>
   </header>
 
-  <!-- SOBRE MÍ -->
   <section class="section" id="sobre-mi">
     <div class="section-header fade-in">
       <span class="section-label">Sobre mí</span>
@@ -165,7 +162,6 @@
     </div>
   </section>
 
-  <!-- HABILIDADES -->
   <section class="section" id="habilidades">
     <div class="section-header fade-in">
       <span class="section-label">Habilidades</span>
@@ -173,21 +169,20 @@
     </div>
     <h2 class="section-title fade-in">Herramientas y tecnologías</h2>
     <div class="skills-grid fade-in">
-      <span class="skill-tag highlight">Power BI</span>
-      <span class="skill-tag highlight">DAX</span>
-      <span class="skill-tag highlight">Power Query</span>
       <span class="skill-tag highlight">Python</span>
-      <span class="skill-tag highlight">OpenCV</span>
+      <span class="skill-tag highlight">SQL</span>
+      <span class="skill-tag highlight">Pandas</span>
+      <span class="skill-tag highlight">Scikit-learn</span>
+      <span class="skill-tag highlight">Power BI</span>
       <span class="skill-tag highlight">Machine Learning</span>
-      <span class="skill-tag">Análisis geoespacial</span>
-      <span class="skill-tag">OCR / Tesseract</span>
       <span class="skill-tag">Modelado de datos</span>
-      <span class="skill-tag">Datos abiertos</span>
+      <span class="skill-tag">Análisis estadístico</span>
+      <span class="skill-tag">Scoring</span>
+      <span class="skill-tag">Matplotlib</span>
       <span class="skill-tag" style="border-style:dashed; color:var(--muted);">+ Agrega más</span>
     </div>
   </section>
 
-  <!-- PROYECTOS -->
   <section class="section" id="proyectos">
     <div class="section-header fade-in">
       <span class="section-label">Proyectos</span>
@@ -195,88 +190,84 @@
     </div>
     <h2 class="section-title fade-in">Trabajo destacado</h2>
 
-    <!-- PROYECTO 1: MOVILIDAD -->
     <div class="project-card fade-in">
       <div class="project-card-top">
-        <span class="project-badge badge-bi">Power BI · Datos abiertos</span>
-        <h3 class="project-title">Densidad poblacional del transporte público de Bogotá</h3>
+        <span class="project-badge badge-ml">Python · SQL · ML Predictivo</span>
+        <h3 class="project-title">Customer Churn Analysis · Sector Telco</h3>
         <p class="project-desc">
-          Dos dashboards interactivos que visualizan la distribución geoespacial de la demanda
-          del sistema Transmilenio y el SITP, construidos sobre los datos abiertos de validaciones
-          por estación y parada. El análisis permite identificar los puntos de mayor afluencia,
-          brechas de cobertura entre sistemas y patrones de movilidad por corredor y localidad.
+          Evaluación y modelado de retención de clientes en la industria de telecomunicaciones. El proyecto combina análisis descriptivo y regresión logística para identificar perfiles en riesgo y proponer acciones comerciales basadas en datos.
         </p>
         <ul class="bullets">
-          <li>Fuente de datos: <strong>validaciones oficiales por estación/parada de Transmilenio</strong> — datos abiertos de la SDM</li>
-          <li>Cruce geoespacial de flujos de validación con la malla vial y distribución de localidades de Bogotá</li>
-          <li>Modelado en <strong>Power BI</strong> con DAX para calcular índices de densidad relativa y comparativos entre sistemas</li>
-          <li>Visualización con mapas de calor, filtros dinámicos por corredor, estación y rango de fechas</li>
+          <li>Análisis de retención sobre <strong>7,043 clientes</strong> con 21 variables de comportamiento, contrato y servicios.</li>
+          <li>Segmentación de clientes en riesgo, identificación de drivers de churn y modelo predictivo (<strong>regresión logística</strong>) con interpretación de coeficientes.</li>
+          <li>Recomendaciones de retención cuantificadas con impacto estimado sobre ingresos recurrentes.</li>
         </ul>
         <div class="project-tags">
-          <span class="project-tag">Transmilenio BRT</span>
-          <span class="project-tag">SITP Urbano</span>
-          <span class="project-tag">Power BI</span>
-          <span class="project-tag">DAX</span>
-          <span class="project-tag">Power Query</span>
-          <span class="project-tag">Datos abiertos SDM</span>
-          <span class="project-tag">Bogotá, Colombia</span>
+          <span class="project-tag">Python (pandas, scikit-learn)</span>
+          <span class="project-tag">SQL</span>
+          <span class="project-tag">Matplotlib</span>
+          <span class="project-tag">Jupyter</span>
         </div>
       </div>
       <div class="project-card-bottom">
-        <a class="project-link" href="#" onclick="return false;">
-          🎬 Ver recorrido en video →
-        </a>
-        <span style="font-size:0.78rem; color:var(--muted); font-style:italic;">← Reemplaza con tu link de YouTube</span>
-      </div>
-    </div>
-
-    <!-- PROYECTO 2: ESCRUTINIO ELECTORAL -->
-    <div class="project-card fade-in">
-      <div class="project-card-top">
-        <span class="project-badge badge-ml">Python · Computer Vision · ML</span>
-        <h3 class="project-title">Sistema de conteo automatizado de votos — Formularios E-14</h3>
-        <p class="project-desc">
-          Pipeline de visión por computadora y machine learning que procesa automáticamente
-          actas de escrutinio electoral colombianas (formularios E-14 en PDF). El sistema detecta
-          y extrae celdas de dígitos manuscritos usando OpenCV, los clasifica con un modelo SVM
-          entrenado y valida los resultados contra los totales impresos — sin depender de
-          coordenadas fijas, adaptable a cualquier formato de PDF.
-        </p>
-        <ul class="bullets">
-          <li>Conversión de PDFs a imágenes con <strong>pdf2image</strong> a 200 DPI para extracción de alta fidelidad</li>
-          <li>Detección morfológica del grid de candidatos con <strong>OpenCV</strong> — sin coordenadas fijas, adaptable a cualquier dimensión de documento</li>
-          <li><strong>OCR con Tesseract</strong> para localización automática de la sección del partido objetivo</li>
-          <li>Entrenamiento de modelo <strong>SVM</strong> para clasificación de dígitos manuscritos (0–9) y marcas ✗</li>
-          <li>Servidor de etiquetado manual en <strong>WebSocket</strong> para alimentar el pipeline de entrenamiento</li>
-          <li>Validación cruzada automática: compara votos calculados vs. total impreso y segrega actas con discrepancias</li>
-        </ul>
-        <div class="project-tags">
-          <span class="project-tag">Python</span>
-          <span class="project-tag">OpenCV</span>
-          <span class="project-tag">Computer Vision</span>
-          <span class="project-tag">OCR / Tesseract</span>
-          <span class="project-tag">SVM</span>
-          <span class="project-tag">pdf2image</span>
-          <span class="project-tag">WebSocket</span>
-          <span class="project-tag">Automatización de documentos</span>
-        </div>
-      </div>
-      <div class="project-card-bottom">
-        <a class="project-link" href="#" onclick="return false;">
+        <a class="project-link" href="https://github.com/juangelduque/customer-churn-telco" target="_blank">
           💻 Ver código en GitHub →
         </a>
-        <span style="font-size:0.78rem; color:var(--muted); font-style:italic;">← Reemplaza con el link al repositorio</span>
       </div>
     </div>
 
-    <!-- PLACEHOLDER -->
-    <div class="placeholder-block fade-in">
-      <strong>✏️ Próximo proyecto</strong>
-      <p>Cuando tengas un tercer proyecto listo, va aquí. Puedes pedirme ayuda para presentarlo.</p>
+    <div class="project-card fade-in">
+      <div class="project-card-top">
+        <span class="project-badge badge-bi">SQL · Python · Analytics</span>
+        <h3 class="project-title">E-commerce Sales & Customer Analytics</h3>
+        <p class="project-desc">
+          Análisis integral de operaciones y comportamiento de clientes para el marketplace Olist (Brasil). A través de la integración de bases de datos relacionales complejas, se extrajeron insights clave sobre la eficiencia logística y la rentabilidad por cliente.
+        </p>
+        <ul class="bullets">
+          <li>Análisis sobre <strong>~100,000 órdenes reales</strong> integrando 9 tablas relacionadas con datos de pedidos, pagos, logística, geografía y reseñas.</li>
+          <li>Diseño de <strong>KPIs comerciales</strong>, segmentación RFM de clientes y análisis de la relación entre tiempos de entrega y satisfacción.</li>
+          <li>Dashboard ejecutivo con hallazgos accionables para áreas comerciales y de operaciones.</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">SQL</span>
+          <span class="project-tag">Python (pandas)</span>
+          <span class="project-tag">Visualización de datos</span>
+          <span class="project-tag">Modelo de datos multi-tabla</span>
+        </div>
+      </div>
+      <div class="project-card-bottom">
+        <a class="project-link" href="https://github.com/juangelduque/ecommerce-sales-analytics" target="_blank">
+          💻 Ver código en GitHub →
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card fade-in">
+      <div class="project-card-top">
+        <span class="project-badge badge-ml">Python · Análisis Estadístico · Scoring</span>
+        <h3 class="project-title">Credit Risk Analysis · Default de Tarjetas de Crédito</h3>
+        <p class="project-desc">
+          Construcción de un modelo de evaluación de riesgo crediticio para predecir la probabilidad de incumplimiento de pagos, permitiendo optimizar el balance entre la expansión de líneas de crédito y la exposición financiera.
+        </p>
+        <ul class="bullets">
+          <li>Análisis de morosidad sobre <strong>30,000 clientes</strong> de tarjeta de crédito, con variables demográficas, historial de pagos y montos.</li>
+          <li>Construcción de un modelo de scoring de riesgo, segmentación de perfiles y evaluación de métricas (<strong>AUC, precisión, recall</strong>).</li>
+          <li>Recomendaciones de política de crédito con cuantificación del trade-off entre cobertura y exposición al riesgo.</li>
+        </ul>
+        <div class="project-tags">
+          <span class="project-tag">Python (pandas, scikit-learn)</span>
+          <span class="project-tag">Análisis estadístico</span>
+          <span class="project-tag">Scoring model</span>
+        </div>
+      </div>
+      <div class="project-card-bottom">
+        <a class="project-link" href="https://github.com/juangelduque/credit-risk-analysis" target="_blank">
+          💻 Ver código en GitHub →
+        </a>
+      </div>
     </div>
   </section>
 
-  <!-- EXPERIENCIA -->
   <section class="section" id="experiencia">
     <div class="section-header fade-in">
       <span class="section-label">Experiencia</span>
@@ -289,7 +280,6 @@
     </div>
   </section>
 
-  <!-- EDUCACIÓN -->
   <section class="section" id="educacion">
     <div class="section-header fade-in">
       <span class="section-label">Educación</span>
@@ -302,7 +292,6 @@
     </div>
   </section>
 
-  <!-- CONTACTO -->
   <section class="section" id="contacto">
     <div class="section-header fade-in">
       <span class="section-label">Contacto</span>
@@ -329,9 +318,8 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer>
-    <span class="footer-copy">© 2025 Juan Angel Duque Lara</span>
+    <span class="footer-copy">© 2026 Juan Angel Duque Lara</span>
     <span class="footer-made">Bogotá, Colombia</span>
   </footer>
 
