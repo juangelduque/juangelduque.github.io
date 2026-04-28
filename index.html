@@ -7,13 +7,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ffffff;
-      --text: #1a1a1a;
-      --secondary: #555555;
-      --accent: #0047AB; /* Azul corporativo analítico */
-      --accent-light: #f0f4f8;
-      --border: #e1e4e8;
-      --tag-bg: #f6f8fa;
+      --bg: #0f172a; /* Azul noche muy oscuro, excelente para la vista */
+      --text: #f1f5f9; /* Blanco suave (no puro) para que no canse al leer */
+      --secondary: #94a3b8; /* Gris azulado para textos secundarios */
+      --accent: #38bdf8; /* Azul claro para resaltar links y botones */
+      --accent-light: rgba(56, 189, 248, 0.1);
+      --border: #1e293b; /* Bordes sutiles */
+      --tag-bg: #1e293b; /* Fondo de las etiquetas tecnológico */
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -55,15 +55,15 @@
       align-items: center; 
       gap: 10px; 
       padding: 12px 24px; 
-      background: var(--text); 
-      color: white; 
+      background: var(--accent); /* Cambiamos a color azul para que destaque */
+      color: #0f172a; /* Texto oscuro para contraste */
       text-decoration: none; 
       border-radius: 6px; 
       font-size: 0.9rem; 
-      font-weight: 500;
-      transition: opacity 0.2s;
+      font-weight: 600;
+      transition: transform 0.2s;
     }
-    .btn-github:hover { opacity: 0.9; }
+    .btn-github:hover { transform: translateY(-2px); opacity: 0.9; }
 
     /* --- CONTACT --- */
     footer { padding: 60px 0 100px; border-top: 1px solid var(--border); }
